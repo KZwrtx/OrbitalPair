@@ -1,4 +1,4 @@
-# Orbital Pair
+[![Orbital Pair 0.8.2](orbital-pair.png)](https://orbital-pair.dimank0.chatgpt.site)
 
 **Мультиплеер для двоих в Kerbal Space Program 1.12.5 через Steam**
 
